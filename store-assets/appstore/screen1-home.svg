@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2688" viewBox="0 0 1242 2688">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07100a"/>
+      <stop offset="100%" stop-color="#0d1f12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8902e"/>
+      <stop offset="50%" stop-color="#f0d060"/>
+      <stop offset="100%" stop-color="#c8902e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#3a8c55" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1242" height="2688" fill="url(#bg)"/>
+  <rect width="1242" height="2688" fill="url(#glow)"/>
+
+  <!-- Top label -->
+  <rect x="0" y="0" width="1242" height="160" fill="rgba(0,0,0,0.4)"/>
+  <text x="621" y="80" text-anchor="middle" fill="#d4a843" font-size="52" font-weight="700" font-family="-apple-system,sans-serif" letter-spacing="4">ANA SAYFA</text>
+  <text x="621" y="130" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="36" font-family="-apple-system,sans-serif">Qiblem Olsun</text>
+
+  <!-- Status bar -->
+  <rect x="60" y="200" width="200" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <text x="1140" y="215" text-anchor="end" fill="rgba(255,255,255,0.6)" font-size="36" font-family="sans-serif">9:41</text>
+
+  <!-- Prayer times card -->
+  <rect x="60" y="260" width="1122" height="340" rx="30" fill="rgba(255,255,255,0.06)" stroke="rgba(212,168,67,0.25)" stroke-width="2"/>
+  <text x="621" y="330" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="34" font-family="-apple-system,sans-serif">Sonraki Namaz</text>
+  <text x="621" y="420" text-anchor="middle" fill="white" font-size="72" font-weight="700" font-family="-apple-system,sans-serif">İkindi</text>
+  <text x="621" y="510" text-anchor="middle" fill="#d4a843" font-size="56" font-weight="600" font-family="-apple-system,sans-serif">16:24</text>
+  <text x="621" y="570" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">1 saat 12 dakika</text>
+
+  <!-- 5 prayer times row -->
+  <rect x="60" y="640" width="1122" height="200" rx="30" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- Sabah -->
+  <text x="165" y="720" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Sabah</text>
+  <text x="165" y="780" text-anchor="middle" fill="white" font-size="38" font-weight="600" font-family="-apple-system,sans-serif">05:42</text>
+  <!-- Öğle -->
+  <text x="390" y="720" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Öğle</text>
+  <text x="390" y="780" text-anchor="middle" fill="white" font-size="38" font-weight="600" font-family="-apple-system,sans-serif">13:12</text>
+  <!-- İkindi - active -->
+  <text x="621" y="720" text-anchor="middle" fill="#d4a843" font-size="28" font-family="-apple-system,sans-serif">İkindi</text>
+  <text x="621" y="780" text-anchor="middle" fill="#d4a843" font-size="38" font-weight="700" font-family="-apple-system,sans-serif">16:24</text>
+  <!-- Akşam -->
+  <text x="852" y="720" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Akşam</text>
+  <text x="852" y="780" text-anchor="middle" fill="white" font-size="38" font-weight="600" font-family="-apple-system,sans-serif">19:08</text>
+  <!-- Yatsı -->
+  <text x="1077" y="720" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Yatsı</text>
+  <text x="1077" y="780" text-anchor="middle" fill="white" font-size="38" font-weight="600" font-family="-apple-system,sans-serif">20:44</text>
+
+  <!-- Kaaba illustration -->
+  <g transform="translate(421,900)">
+    <rect x="60" y="220" width="280" height="200" rx="8" fill="#1e1812"/>
+    <polygon points="20,220 200,140 380,220" fill="#2a2018"/>
+    <rect x="60" y="220" width="280" height="18" fill="url(#gold)"/>
+    <rect x="120" y="300" width="130" height="120" rx="6" fill="rgba(0,0,0,0.5)"/>
+    <rect x="120" y="300" width="130" height="14" fill="url(#gold)" opacity="0.8"/>
+    <ellipse cx="200" cy="430" rx="160" ry="24" fill="rgba(212,168,67,0.1)"/>
+  </g>
+
+  <!-- Quick access buttons -->
+  <text x="621" y="1520" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">Hızlı Erişim</text>
+
+  <!-- Kıble button -->
+  <rect x="60" y="1560" width="530" height="180" rx="24" fill="rgba(58,140,85,0.15)" stroke="rgba(58,140,85,0.4)" stroke-width="2"/>
+  <text x="325" y="1640" text-anchor="middle" font-size="60">🕋</text>
+  <text x="325" y="1700" text-anchor="middle" fill="white" font-size="36" font-weight="600" font-family="-apple-system,sans-serif">AR Kıble</text>
+
+  <!-- Tesbih button -->
+  <rect x="652" y="1560" width="530" height="180" rx="24" fill="rgba(144,96,212,0.15)" stroke="rgba(144,96,212,0.4)" stroke-width="2"/>
+  <text x="917" y="1640" text-anchor="middle" font-size="60">📿</text>
+  <text x="917" y="1700" text-anchor="middle" fill="white" font-size="36" font-weight="600" font-family="-apple-system,sans-serif">Tesbih</text>
+
+  <!-- Tracker button -->
+  <rect x="60" y="1760" width="530" height="180" rx="24" fill="rgba(212,168,67,0.12)" stroke="rgba(212,168,67,0.35)" stroke-width="2"/>
+  <text x="325" y="1840" text-anchor="middle" font-size="60">🔥</text>
+  <text x="325" y="1900" text-anchor="middle" fill="white" font-size="36" font-weight="600" font-family="-apple-system,sans-serif">Namaz Takibi</text>
+
+  <!-- Kabe button -->
+  <rect x="652" y="1760" width="530" height="180" rx="24" fill="rgba(255,100,100,0.12)" stroke="rgba(255,100,100,0.3)" stroke-width="2"/>
+  <text x="917" y="1840" text-anchor="middle" font-size="60">📡</text>
+  <text x="917" y="1900" text-anchor="middle" fill="white" font-size="36" font-weight="600" font-family="-apple-system,sans-serif">Kabe Yayını</text>
+
+  <!-- Location -->
+  <text x="621" y="2020" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="30" font-family="-apple-system,sans-serif">📍 İstanbul, Türkiye</text>
+
+  <!-- Bottom nav -->
+  <rect x="0" y="2540" width="1242" height="148" fill="rgba(10,20,14,0.95)"/>
+  <line x1="0" y1="2540" x2="1242" y2="2540" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="155" y="2610" text-anchor="middle" font-size="52">🏠</text>
+  <text x="155" y="2658" text-anchor="middle" fill="#d4a843" font-size="26" font-family="-apple-system,sans-serif">Ana Sayfa</text>
+  <text x="400" y="2610" text-anchor="middle" font-size="52">🕋</text>
+  <text x="400" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Kıble</text>
+  <text x="621" y="2610" text-anchor="middle" font-size="52">📿</text>
+  <text x="621" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Tesbih</text>
+  <text x="842" y="2610" text-anchor="middle" font-size="52">📊</text>
+  <text x="842" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Takip</text>
+  <text x="1087" y="2610" text-anchor="middle" font-size="52">⚙️</text>
+  <text x="1087" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ayarlar</text>
+</svg>

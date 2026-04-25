@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2688" viewBox="0 0 1242 2688">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07100a"/>
+      <stop offset="100%" stop-color="#0d1f12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8902e"/>
+      <stop offset="50%" stop-color="#f0d060"/>
+      <stop offset="100%" stop-color="#c8902e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1242" height="2688" fill="url(#bg)"/>
+
+  <!-- Top label -->
+  <rect x="0" y="0" width="1242" height="160" fill="rgba(0,0,0,0.4)"/>
+  <text x="621" y="80" text-anchor="middle" fill="#d4a843" font-size="52" font-weight="700" font-family="-apple-system,sans-serif" letter-spacing="4">NAMAZ TAKİBİ</text>
+  <text x="621" y="130" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="36" font-family="-apple-system,sans-serif">14 Günlük Seri · Rozetler</text>
+
+  <!-- Streak badge -->
+  <rect x="261" y="200" width="720" height="160" rx="30" fill="rgba(212,168,67,0.12)" stroke="rgba(212,168,67,0.4)" stroke-width="2"/>
+  <text x="440" y="270" text-anchor="middle" font-size="80">🔥</text>
+  <text x="700" y="268" text-anchor="start" fill="white" font-size="60" font-weight="800" font-family="-apple-system,sans-serif">14 Gün</text>
+  <text x="700" y="328" text-anchor="start" fill="rgba(255,255,255,0.5)" font-size="30" font-family="-apple-system,sans-serif">Kesintisiz seri</text>
+
+  <!-- Weekly heatmap -->
+  <text x="621" y="440" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">Son 4 Hafta</text>
+
+  <!-- Day headers -->
+  <text x="155" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Pzt</text>
+  <text x="305" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Sal</text>
+  <text x="455" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Çar</text>
+  <text x="605" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Per</text>
+  <text x="755" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Cum</text>
+  <text x="905" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Cmt</text>
+  <text x="1055" y="490" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="28" font-family="-apple-system,sans-serif">Paz</text>
+
+  <!-- Heatmap rows - full green = all 5 prayers, partial = some -->
+  <!-- Row 1 (4 weeks ago) -->
+  <rect x="100" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="250" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="400" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.5)"/>
+  <rect x="550" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="700" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.7)"/>
+  <rect x="850" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="1000" y="510" width="110" height="110" rx="12" fill="rgba(58,140,85,0.4)"/>
+  <!-- Row 2 -->
+  <rect x="100" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="250" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="400" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="550" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.6)"/>
+  <rect x="700" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="850" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="1000" y="640" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <!-- Row 3 -->
+  <rect x="100" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="250" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="400" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="550" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="700" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="850" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="1000" y="770" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <!-- Row 4 (this week) - today highlighted -->
+  <rect x="100" y="900" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="250" y="900" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="400" y="900" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="550" y="900" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)"/>
+  <rect x="700" y="900" width="110" height="110" rx="12" fill="rgba(58,140,85,0.9)" stroke="#d4a843" stroke-width="3"/>
+  <rect x="850" y="900" width="110" height="110" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <rect x="1000" y="900" width="110" height="110" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <text x="755" y="1000" text-anchor="middle" fill="white" font-size="24" font-family="-apple-system,sans-serif">Bugün</text>
+
+  <!-- Today's checklist -->
+  <text x="621" y="1100" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">Bugünün Namazları</text>
+
+  <!-- Prayer checkboxes -->
+  <rect x="60" y="1130" width="1122" height="88" rx="16" fill="rgba(58,140,85,0.15)" stroke="rgba(58,140,85,0.3)" stroke-width="1"/>
+  <circle cx="130" cy="1174" r="26" fill="rgba(58,140,85,0.8)"/>
+  <text x="130" y="1183" text-anchor="middle" fill="white" font-size="28">✓</text>
+  <text x="200" y="1183" fill="white" font-size="34" font-family="-apple-system,sans-serif">Sabah  </text>
+  <text x="400" y="1183" fill="rgba(255,255,255,0.5)" font-size="34" font-family="-apple-system,sans-serif">05:42</text>
+
+  <rect x="60" y="1234" width="1122" height="88" rx="16" fill="rgba(58,140,85,0.15)" stroke="rgba(58,140,85,0.3)" stroke-width="1"/>
+  <circle cx="130" cy="1278" r="26" fill="rgba(58,140,85,0.8)"/>
+  <text x="130" y="1287" text-anchor="middle" fill="white" font-size="28">✓</text>
+  <text x="200" y="1287" fill="white" font-size="34" font-family="-apple-system,sans-serif">Öğle</text>
+  <text x="400" y="1287" fill="rgba(255,255,255,0.5)" font-size="34" font-family="-apple-system,sans-serif">13:12</text>
+
+  <rect x="60" y="1338" width="1122" height="88" rx="16" fill="rgba(58,140,85,0.15)" stroke="rgba(58,140,85,0.3)" stroke-width="1"/>
+  <circle cx="130" cy="1382" r="26" fill="rgba(58,140,85,0.8)"/>
+  <text x="130" y="1391" text-anchor="middle" fill="white" font-size="28">✓</text>
+  <text x="200" y="1391" fill="white" font-size="34" font-family="-apple-system,sans-serif">İkindi</text>
+  <text x="400" y="1391" fill="rgba(255,255,255,0.5)" font-size="34" font-family="-apple-system,sans-serif">16:24</text>
+
+  <rect x="60" y="1442" width="1122" height="88" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <circle cx="130" cy="1486" r="26" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="200" y="1495" fill="rgba(255,255,255,0.4)" font-size="34" font-family="-apple-system,sans-serif">Akşam</text>
+  <text x="400" y="1495" fill="rgba(255,255,255,0.3)" font-size="34" font-family="-apple-system,sans-serif">19:08</text>
+
+  <rect x="60" y="1546" width="1122" height="88" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <circle cx="130" cy="1590" r="26" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="200" y="1599" fill="rgba(255,255,255,0.4)" font-size="34" font-family="-apple-system,sans-serif">Yatsı</text>
+  <text x="400" y="1599" fill="rgba(255,255,255,0.3)" font-size="34" font-family="-apple-system,sans-serif">20:44</text>
+
+  <!-- Badges -->
+  <text x="621" y="1720" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">Kazanılan Rozetler</text>
+  <text x="200" y="1840" text-anchor="middle" font-size="90">🌟</text>
+  <text x="200" y="1900" text-anchor="middle" fill="white" font-size="26" font-family="-apple-system,sans-serif">7 Gün</text>
+  <text x="440" y="1840" text-anchor="middle" font-size="90">🔥</text>
+  <text x="440" y="1900" text-anchor="middle" fill="white" font-size="26" font-family="-apple-system,sans-serif">14 Gün</text>
+  <text x="680" y="1840" text-anchor="middle" font-size="90" opacity="0.3">🏆</text>
+  <text x="680" y="1900" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="26" font-family="-apple-system,sans-serif">30 Gün</text>
+  <text x="920" y="1840" text-anchor="middle" font-size="90" opacity="0.3">💎</text>
+  <text x="920" y="1900" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="26" font-family="-apple-system,sans-serif">100 Gün</text>
+
+  <!-- Bottom nav -->
+  <rect x="0" y="2540" width="1242" height="148" fill="rgba(10,20,14,0.95)"/>
+  <line x1="0" y1="2540" x2="1242" y2="2540" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="155" y="2610" text-anchor="middle" font-size="52">🏠</text>
+  <text x="155" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ana Sayfa</text>
+  <text x="400" y="2610" text-anchor="middle" font-size="52">🕋</text>
+  <text x="400" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Kıble</text>
+  <text x="621" y="2610" text-anchor="middle" font-size="52">📿</text>
+  <text x="621" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Tesbih</text>
+  <text x="842" y="2610" text-anchor="middle" font-size="52">📊</text>
+  <text x="842" y="2658" text-anchor="middle" fill="#d4a843" font-size="26" font-family="-apple-system,sans-serif">Takip</text>
+  <text x="1087" y="2610" text-anchor="middle" font-size="52">⚙️</text>
+  <text x="1087" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ayarlar</text>
+</svg>

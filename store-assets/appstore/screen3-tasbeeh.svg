@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2688" viewBox="0 0 1242 2688">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07100a"/>
+      <stop offset="100%" stop-color="#0d1f12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8902e"/>
+      <stop offset="50%" stop-color="#f0d060"/>
+      <stop offset="100%" stop-color="#c8902e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#6030b0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1242" height="2688" fill="url(#bg)"/>
+  <rect width="1242" height="2688" fill="url(#glow)"/>
+
+  <!-- Top label -->
+  <rect x="0" y="0" width="1242" height="160" fill="rgba(0,0,0,0.4)"/>
+  <text x="621" y="80" text-anchor="middle" fill="#d4a843" font-size="52" font-weight="700" font-family="-apple-system,sans-serif" letter-spacing="4">TESBİH SAYACI</text>
+  <text x="621" y="130" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="36" font-family="-apple-system,sans-serif">Zikir ve İbadet Takibi</text>
+
+  <!-- Dhikr selector tabs -->
+  <rect x="60" y="200" width="1122" height="100" rx="20" fill="rgba(255,255,255,0.04)"/>
+  <rect x="68" y="208" width="300" height="84" rx="16" fill="rgba(144,96,212,0.3)" stroke="rgba(144,96,212,0.6)" stroke-width="1"/>
+  <text x="218" y="262" text-anchor="middle" fill="white" font-size="30" font-weight="600" font-family="-apple-system,sans-serif">Sübhanallah</text>
+  <text x="520" y="262" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Elhamdülillah</text>
+  <text x="810" y="262" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Allahu Ekber</text>
+  <text x="1080" y="262" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Estağfirullah</text>
+
+  <!-- Progress ring -->
+  <circle cx="621" cy="760" r="320" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="30"/>
+  <circle cx="621" cy="760" r="320" fill="none" stroke="rgba(144,96,212,0.5)" stroke-width="30"
+    stroke-dasharray="1407" stroke-dashoffset="470" stroke-linecap="round"
+    transform="rotate(-90 621 760)"/>
+  <circle cx="621" cy="760" r="320" fill="none" stroke="url(#gold)" stroke-width="4"
+    stroke-dasharray="1407" stroke-dashoffset="470" stroke-linecap="round"
+    transform="rotate(-90 621 760)"/>
+
+  <!-- Count -->
+  <text x="621" y="720" text-anchor="middle" fill="white" font-size="160" font-weight="800" font-family="-apple-system,sans-serif">67</text>
+  <text x="621" y="820" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="36" font-family="-apple-system,sans-serif">/ 100 hedef</text>
+
+  <!-- Bead dots -->
+  <g fill="rgba(144,96,212,0.8)">
+    <circle cx="261" cy="1140" r="18"/>
+    <circle cx="321" cy="1140" r="18"/>
+    <circle cx="381" cy="1140" r="18"/>
+    <circle cx="441" cy="1140" r="18"/>
+    <circle cx="501" cy="1140" r="18"/>
+    <circle cx="561" cy="1140" r="18"/>
+    <circle cx="621" cy="1140" r="18"/>
+  </g>
+  <g fill="rgba(255,255,255,0.15)">
+    <circle cx="681" cy="1140" r="18"/>
+    <circle cx="741" cy="1140" r="18"/>
+    <circle cx="801" cy="1140" r="18"/>
+    <circle cx="861" cy="1140" r="18"/>
+    <circle cx="921" cy="1140" r="18"/>
+    <circle cx="981" cy="1140" r="18"/>
+  </g>
+
+  <!-- Tap button -->
+  <circle cx="621" cy="1400" r="220" fill="rgba(144,96,212,0.15)" stroke="rgba(144,96,212,0.4)" stroke-width="3"/>
+  <circle cx="621" cy="1400" r="180" fill="rgba(144,96,212,0.25)" stroke="rgba(144,96,212,0.6)" stroke-width="2"/>
+  <text x="621" y="1360" text-anchor="middle" font-size="80">📿</text>
+  <text x="621" y="1450" text-anchor="middle" fill="white" font-size="40" font-weight="700" font-family="-apple-system,sans-serif">Dokun</text>
+
+  <!-- Stats row -->
+  <rect x="60" y="1680" width="340" height="180" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="230" y="1750" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Bugün</text>
+  <text x="230" y="1820" text-anchor="middle" fill="white" font-size="52" font-weight="700" font-family="-apple-system,sans-serif">342</text>
+
+  <rect x="451" y="1680" width="340" height="180" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="621" y="1750" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Bu Hafta</text>
+  <text x="621" y="1820" text-anchor="middle" fill="white" font-size="52" font-weight="700" font-family="-apple-system,sans-serif">2.184</text>
+
+  <rect x="842" y="1680" width="340" height="180" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="1012" y="1750" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="28" font-family="-apple-system,sans-serif">Toplam</text>
+  <text x="1012" y="1820" text-anchor="middle" fill="#d4a843" font-size="52" font-weight="700" font-family="-apple-system,sans-serif">184K</text>
+
+  <!-- Reset button -->
+  <rect x="261" y="1920" width="720" height="100" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="621" y="1984" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="34" font-family="-apple-system,sans-serif">↺  Sıfırla</text>
+
+  <!-- Bottom nav -->
+  <rect x="0" y="2540" width="1242" height="148" fill="rgba(10,20,14,0.95)"/>
+  <line x1="0" y1="2540" x2="1242" y2="2540" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="155" y="2610" text-anchor="middle" font-size="52">🏠</text>
+  <text x="155" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ana Sayfa</text>
+  <text x="400" y="2610" text-anchor="middle" font-size="52">🕋</text>
+  <text x="400" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Kıble</text>
+  <text x="621" y="2610" text-anchor="middle" font-size="52">📿</text>
+  <text x="621" y="2658" text-anchor="middle" fill="#d4a843" font-size="26" font-family="-apple-system,sans-serif">Tesbih</text>
+  <text x="842" y="2610" text-anchor="middle" font-size="52">📊</text>
+  <text x="842" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Takip</text>
+  <text x="1087" y="2610" text-anchor="middle" font-size="52">⚙️</text>
+  <text x="1087" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ayarlar</text>
+</svg>

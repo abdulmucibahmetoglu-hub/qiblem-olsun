@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2688" viewBox="0 0 1242 2688">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07100a"/>
+      <stop offset="100%" stop-color="#0d1f12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8902e"/>
+      <stop offset="50%" stop-color="#f0d060"/>
+      <stop offset="100%" stop-color="#c8902e"/>
+    </linearGradient>
+    <linearGradient id="goldbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1f06"/>
+      <stop offset="100%" stop-color="#1a1204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1242" height="2688" fill="url(#bg)"/>
+  <rect width="1242" height="2688" fill="url(#glow)"/>
+
+  <!-- Top label -->
+  <rect x="0" y="0" width="1242" height="160" fill="rgba(0,0,0,0.4)"/>
+  <text x="621" y="80" text-anchor="middle" fill="#d4a843" font-size="52" font-weight="700" font-family="-apple-system,sans-serif" letter-spacing="4">PREMİUM</text>
+  <text x="621" y="130" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="36" font-family="-apple-system,sans-serif">Tüm Özelliklere Sınırsız Erişim</text>
+
+  <!-- Crown icon -->
+  <text x="621" y="360" text-anchor="middle" font-size="160">👑</text>
+
+  <!-- Premium card -->
+  <rect x="60" y="420" width="1122" height="460" rx="36" fill="url(#goldbg)" stroke="rgba(212,168,67,0.5)" stroke-width="2"/>
+
+  <!-- Stars -->
+  <text x="200" y="510" text-anchor="middle" font-size="44">⭐</text>
+  <text x="300" y="510" text-anchor="middle" font-size="44">⭐</text>
+  <text x="400" y="510" text-anchor="middle" font-size="44">⭐</text>
+  <text x="500" y="510" text-anchor="middle" font-size="44">⭐</text>
+  <text x="600" y="510" text-anchor="middle" font-size="44">⭐</text>
+
+  <text x="621" y="590" text-anchor="middle" fill="url(#gold)" font-size="54" font-weight="800" font-family="-apple-system,sans-serif">Qiblem Olsun Premium</text>
+
+  <!-- Feature list -->
+  <text x="200" y="668" fill="#d4a843" font-size="36" font-family="-apple-system,sans-serif">✓</text>
+  <text x="260" y="668" fill="white" font-size="36" font-family="-apple-system,sans-serif">Reklamlara son</text>
+
+  <text x="200" y="722" fill="#d4a843" font-size="36" font-family="-apple-system,sans-serif">✓</text>
+  <text x="260" y="722" fill="white" font-size="36" font-family="-apple-system,sans-serif">Tüm ezan sesleri açık</text>
+
+  <text x="200" y="776" fill="#d4a843" font-size="36" font-family="-apple-system,sans-serif">✓</text>
+  <text x="260" y="776" fill="white" font-size="36" font-family="-apple-system,sans-serif">Sınırsız namaz geçmişi</text>
+
+  <text x="200" y="830" fill="#d4a843" font-size="36" font-family="-apple-system,sans-serif">✓</text>
+  <text x="260" y="830" fill="white" font-size="36" font-family="-apple-system,sans-serif">Widget desteği</text>
+
+  <!-- Price -->
+  <rect x="261" y="920" width="720" height="140" rx="28" fill="rgba(212,168,67,0.15)" stroke="rgba(212,168,67,0.4)" stroke-width="1.5"/>
+  <text x="621" y="978" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="30" font-family="-apple-system,sans-serif">Yıllık Plan</text>
+  <text x="621" y="1040" text-anchor="middle" fill="white" font-size="52" font-weight="800" font-family="-apple-system,sans-serif">₺99  <tspan fill="rgba(255,255,255,0.4)" font-size="34" font-weight="400">/ yıl</tspan></text>
+
+  <!-- CTA button -->
+  <rect x="120" y="1100" width="1002" height="160" rx="40" fill="url(#gold)"/>
+  <text x="621" y="1196" text-anchor="middle" fill="#07100a" font-size="52" font-weight="800" font-family="-apple-system,sans-serif">Premium'a Geç</text>
+
+  <!-- Restore -->
+  <text x="621" y="1320" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="32" font-family="-apple-system,sans-serif">Satın alımı geri yükle</text>
+
+  <!-- Kaaba live preview -->
+  <rect x="60" y="1380" width="1122" height="500" rx="30" fill="rgba(0,0,0,0.4)" stroke="rgba(212,168,67,0.2)" stroke-width="1"/>
+  <text x="621" y="1450" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="32" font-family="-apple-system,sans-serif">Kabe Canlı Yayını</text>
+  <!-- Mock live stream frame -->
+  <rect x="120" y="1480" width="1002" height="340" rx="20" fill="rgba(20,40,28,0.8)"/>
+  <!-- Simple Kaaba silhouette in frame -->
+  <g transform="translate(421,1560)">
+    <rect x="60" y="130" width="280" height="200" rx="8" fill="#2a2018"/>
+    <polygon points="20,130 200,60 380,130" fill="#3a2e1a"/>
+    <rect x="60" y="130" width="280" height="14" fill="#d4a843" opacity="0.8"/>
+    <rect x="120" y="200" width="120" height="130" rx="5" fill="rgba(0,0,0,0.5)"/>
+  </g>
+  <!-- LIVE badge -->
+  <rect x="140" y="1496" width="100" height="46" rx="10" fill="red"/>
+  <text x="190" y="1527" text-anchor="middle" fill="white" font-size="26" font-weight="700" font-family="-apple-system,sans-serif">CANLI</text>
+
+  <!-- Bottom nav -->
+  <rect x="0" y="2540" width="1242" height="148" fill="rgba(10,20,14,0.95)"/>
+  <line x1="0" y1="2540" x2="1242" y2="2540" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="155" y="2610" text-anchor="middle" font-size="52">🏠</text>
+  <text x="155" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ana Sayfa</text>
+  <text x="400" y="2610" text-anchor="middle" font-size="52">🕋</text>
+  <text x="400" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Kıble</text>
+  <text x="621" y="2610" text-anchor="middle" font-size="52">📿</text>
+  <text x="621" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Tesbih</text>
+  <text x="842" y="2610" text-anchor="middle" font-size="52">📊</text>
+  <text x="842" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Takip</text>
+  <text x="1087" y="2610" text-anchor="middle" font-size="52">⚙️</text>
+  <text x="1087" y="2658" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="26" font-family="-apple-system,sans-serif">Ayarlar</text>
+</svg>
