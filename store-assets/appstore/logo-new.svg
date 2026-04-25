@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#0f2318"/>
+      <stop offset="100%" stop-color="#060e09"/>
+    </radialGradient>
+
+    <!-- Gold gradient -->
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a06820"/>
+      <stop offset="30%" stop-color="#f0d060"/>
+      <stop offset="60%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#a06820"/>
+    </linearGradient>
+
+    <!-- Gold vertical -->
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d060"/>
+      <stop offset="50%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#8a5818"/>
+    </linearGradient>
+
+    <!-- Kaaba cloth gradient -->
+    <linearGradient id="kaabaCloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1408"/>
+      <stop offset="100%" stop-color="#0d0c08"/>
+    </linearGradient>
+
+    <!-- Green glow -->
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3a8c55" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+
+    <!-- Compass glow -->
+    <radialGradient id="compassGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+
+    <!-- Needle gold -->
+    <linearGradient id="needleGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5e070"/>
+      <stop offset="100%" stop-color="#c8902e"/>
+    </linearGradient>
+
+    <!-- Soft shadow filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Clip for rounded square -->
+    <clipPath id="roundedSquare">
+      <rect width="1024" height="1024" rx="220" ry="220"/>
+    </clipPath>
+  </defs>
+
+  <!-- ── Rounded square background ── -->
+  <g clip-path="url(#roundedSquare)">
+    <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+
+    <!-- Green ambient glow center -->
+    <ellipse cx="512" cy="480" rx="450" ry="400" fill="url(#greenGlow)"/>
+
+    <!-- Islamic geometric pattern (subtle) -->
+    <g opacity="0.055" stroke="white" stroke-width="1" fill="none">
+      <!-- Octagram pattern tiled -->
+      <polygon points="512,60 572,180 700,180 620,260 650,390 512,320 374,390 404,260 324,180 452,180" />
+      <polygon points="512,60 572,180 700,180 620,260 650,390 512,320 374,390 404,260 324,180 452,180"
+               transform="rotate(22.5 512 512) scale(1.6) translate(-192,-192)"/>
+      <circle cx="512" cy="220" r="60"/>
+      <circle cx="200" cy="440" r="60"/>
+      <circle cx="824" cy="440" r="60"/>
+      <circle cx="200" cy="800" r="60"/>
+      <circle cx="824" cy="800" r="60"/>
+      <circle cx="512" cy="900" r="60"/>
+    </g>
+
+    <!-- ── Compass ring (background) ── -->
+    <circle cx="512" cy="490" r="330" fill="rgba(212,168,67,0.04)" stroke="rgba(212,168,67,0.18)" stroke-width="2"/>
+    <circle cx="512" cy="490" r="300" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+    <!-- Compass tick marks -->
+    <g stroke="rgba(212,168,67,0.5)" stroke-width="2">
+      <!-- Major ticks (N S E W) -->
+      <line x1="512" y1="168" x2="512" y2="196"/>
+      <line x1="512" y1="784" x2="512" y2="812"/>
+      <line x1="196" y1="490" x2="224" y2="490"/>
+      <line x1="800" y1="490" x2="828" y2="490"/>
+    </g>
+    <g stroke="rgba(212,168,67,0.25)" stroke-width="1.5">
+      <!-- 45-degree ticks -->
+      <line x1="719" y1="261" x2="704" y2="276"/>
+      <line x1="305" y1="261" x2="320" y2="276"/>
+      <line x1="719" y1="719" x2="704" y2="704"/>
+      <line x1="305" y1="719" x2="320" y2="704"/>
+    </g>
+
+    <!-- Cardinal labels -->
+    <text x="512" y="158" text-anchor="middle" fill="#d4a843" font-size="48" font-weight="900" font-family="Georgia,serif" opacity="0.9">N</text>
+    <text x="512" y="840" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="36" font-family="Georgia,serif">S</text>
+    <text x="172" y="505" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="36" font-family="Georgia,serif">W</text>
+    <text x="852" y="505" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="36" font-family="Georgia,serif">E</text>
+
+    <!-- ── Kaaba (center-bottom area) ── -->
+    <g transform="translate(512,490)" filter="url(#glow)">
+      <!-- Shadow/glow under kaaba -->
+      <ellipse cx="0" cy="185" rx="170" ry="28" fill="rgba(212,168,67,0.12)"/>
+
+      <!-- Kaaba body -->
+      <rect x="-140" y="40" width="280" height="150" rx="6" fill="url(#kaabaCloth)"/>
+      <!-- Kaaba right face (darker) -->
+      <rect x="0" y="40" width="140" height="150" rx="0" fill="rgba(0,0,0,0.35)"/>
+      <!-- Kaaba roof triangle -->
+      <polygon points="-165,40 0,-55 165,40" fill="#1e1808"/>
+      <!-- Roof right darker -->
+      <polygon points="0,-55 165,40 0,40" fill="rgba(0,0,0,0.3)"/>
+
+      <!-- Gold belt (kiswa band) -->
+      <rect x="-140" y="40" width="280" height="22" fill="url(#goldH)"/>
+
+      <!-- Calligraphy hint on belt -->
+      <rect x="-100" y="46" width="200" height="10" rx="5" fill="rgba(0,0,0,0.3)" opacity="0.5"/>
+
+      <!-- Door -->
+      <rect x="-50" y="100" width="100" height="90" rx="6" fill="rgba(0,0,0,0.55)"/>
+      <!-- Door arch -->
+      <path d="M-50,116 Q0,88 50,116" fill="rgba(0,0,0,0.55)" stroke="none"/>
+      <!-- Door gold frame -->
+      <rect x="-50" y="100" width="100" height="10" fill="url(#goldH)" opacity="0.85"/>
+      <rect x="-50" y="100" width="8" height="90" fill="url(#goldV)" opacity="0.5"/>
+      <rect x="42" y="100" width="8" height="90" fill="url(#goldV)" opacity="0.5"/>
+
+      <!-- Door handle -->
+      <circle cx="0" cy="148" r="6" fill="#d4a843" opacity="0.8"/>
+    </g>
+
+    <!-- ── Compass needle (pointing toward Kaaba / SE) ── -->
+    <g transform="translate(512,490) rotate(148)" filter="url(#softGlow)">
+      <!-- Gold tip (qibla direction) -->
+      <polygon points="0,-250 -14,-60 14,-60" fill="url(#needleGold)" opacity="0.95"/>
+      <!-- Dark tail -->
+      <polygon points="0,250 -14,60 14,60" fill="#2a3020" opacity="0.6"/>
+    </g>
+
+    <!-- Needle center cap -->
+    <circle cx="512" cy="490" r="22" fill="url(#goldH)"/>
+    <circle cx="512" cy="490" r="12" fill="#080e0a"/>
+    <circle cx="512" cy="490" r="5" fill="#d4a843"/>
+
+    <!-- ── Minaret (right side, elegant) ── -->
+    <g transform="translate(730,200)" opacity="0.9">
+      <!-- Minaret base -->
+      <rect x="-18" y="220" width="36" height="100" fill="rgba(212,168,67,0.15)" stroke="rgba(212,168,67,0.4)" stroke-width="1.5"/>
+      <!-- Shaft -->
+      <rect x="-13" y="80" width="26" height="145" fill="rgba(212,168,67,0.12)" stroke="rgba(212,168,67,0.35)" stroke-width="1.5"/>
+      <!-- Balcony -->
+      <rect x="-22" y="72" width="44" height="12" rx="3" fill="url(#goldH)" opacity="0.7"/>
+      <!-- Upper shaft -->
+      <rect x="-9" y="20" width="18" height="56" fill="rgba(212,168,67,0.15)" stroke="rgba(212,168,67,0.4)" stroke-width="1.5"/>
+      <!-- Balcony 2 -->
+      <rect x="-16" y="14" width="32" height="9" rx="3" fill="url(#goldH)" opacity="0.7"/>
+      <!-- Spire -->
+      <polygon points="0,-20 -8,14 8,14" fill="url(#goldV)" opacity="0.9"/>
+      <!-- Crescent on top -->
+      <text x="0" y="-22" text-anchor="middle" fill="#d4a843" font-size="22" opacity="0.9">☽</text>
+    </g>
+
+    <!-- ── Second minaret (left, smaller/behind) ── -->
+    <g transform="translate(294,230)" opacity="0.6">
+      <rect x="-14" y="180" width="28" height="80" fill="rgba(212,168,67,0.1)" stroke="rgba(212,168,67,0.25)" stroke-width="1"/>
+      <rect x="-10" y="70" width="20" height="115" fill="rgba(212,168,67,0.08)" stroke="rgba(212,168,67,0.25)" stroke-width="1"/>
+      <rect x="-18" y="62" width="36" height="10" rx="2" fill="url(#goldH)" opacity="0.5"/>
+      <rect x="-7" y="18" width="14" height="48" fill="rgba(212,168,67,0.1)" stroke="rgba(212,168,67,0.25)" stroke-width="1"/>
+      <rect x="-12" y="12" width="24" height="8" rx="2" fill="url(#goldH)" opacity="0.5"/>
+      <polygon points="0,-16 -6,12 6,12" fill="url(#goldV)" opacity="0.7"/>
+      <text x="0" y="-18" text-anchor="middle" fill="#d4a843" font-size="17" opacity="0.7">☽</text>
+    </g>
+
+    <!-- ── Star and crescent top center ── -->
+    <g transform="translate(512,105)">
+      <text x="0" y="0" text-anchor="middle" fill="#d4a843" font-size="38" font-weight="300" opacity="0.7">☽</text>
+      <circle cx="14" cy="-14" r="5" fill="#d4a843" opacity="0.7"/>
+    </g>
+
+    <!-- ── Subtle ripple rings around compass ── -->
+    <circle cx="512" cy="490" r="350" fill="none" stroke="rgba(212,168,67,0.07)" stroke-width="2"/>
+    <circle cx="512" cy="490" r="370" fill="none" stroke="rgba(212,168,67,0.04)" stroke-width="1.5"/>
+
+    <!-- ── Ground / horizon line ── -->
+    <line x1="120" y1="680" x2="904" y2="680" stroke="rgba(212,168,67,0.15)" stroke-width="1"/>
+
+    <!-- ── App name ── -->
+    <text x="512" y="790"
+      text-anchor="middle"
+      fill="url(#goldH)"
+      font-size="72"
+      font-weight="800"
+      font-family="-apple-system,Helvetica Neue,sans-serif"
+      letter-spacing="-1"
+      filter="url(#glow)">Qiblem Olsun</text>
+
+    <!-- Tagline -->
+    <text x="512" y="848"
+      text-anchor="middle"
+      fill="rgba(212,168,67,0.55)"
+      font-size="30"
+      font-weight="400"
+      font-family="-apple-system,Helvetica Neue,sans-serif"
+      letter-spacing="5">KIBLE  •  VAKİT  •  ZİKİR</text>
+
+    <!-- Bottom green accent line -->
+    <rect x="312" y="870" width="400" height="3" rx="2" fill="rgba(58,140,85,0.5)"/>
+
+  </g>
+</svg>
