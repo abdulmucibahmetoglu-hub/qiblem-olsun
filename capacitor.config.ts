@@ -1,7 +1,7 @@
 import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.qiblemolusun.app',
+  appId: 'com.qiblefinder',
   appName: 'Qiblem Olsun',
   webDir: 'dist',
   plugins: {
