@@ -52,14 +52,6 @@ export default function SettingsScreen({ onNav }) {
           </div>
           <div style={{ color: 'white', fontSize: 20, fontWeight: 800, letterSpacing: '-0.4px' }}>Ayarlar</div>
         </div>
-        <div style={{ background: `linear-gradient(135deg,#2a1a00,${GOLD}18)`, border: `1px solid ${GOLD}33`, borderRadius: 20, padding: '16px 18px', marginBottom: 20, display: 'flex', gap: 12, alignItems: 'center' }}>
-          <div style={{ fontSize: 28 }}>✨</div>
-          <div style={{ flex: 1 }}>
-            <div style={{ fontSize: 14, fontWeight: 800, color: GOLD }}>Premium'a Geç</div>
-            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)', marginTop: 2 }}>Reklamsız, tüm özellikler, öncelikli destek</div>
-          </div>
-          <button style={{ background: GOLD, color: '#111', border: 'none', borderRadius: 12, padding: '9px 14px', fontSize: 12, fontWeight: 800, cursor: 'pointer', flexShrink: 0 }}>₺49/ay</button>
-        </div>
         <Section title="BİLDİRİMLER">
           <Row border={false} icon="🔔" label="Ezan Bildirimi" sub="Her vakitte bildirim al" right={<Toggle on={notifEzan} toggle={() => setNotifEzan(v => !v)} />} />
           <Row icon="⏰" label="Vakit Öncesi Hatırlatma" sub="10 dakika önceden uyar" right={<Toggle on={notifVakit} toggle={() => setNotifVakit(v => !v)} />} />

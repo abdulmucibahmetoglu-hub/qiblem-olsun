@@ -1,4 +1,15 @@
+import { Capacitor } from '@capacitor/core';
+
+const isNative = Capacitor.isNativePlatform();
+
 export default function Phone({ children, dark = false, bg = '#0a0f0a' }) {
+  if (isNative) {
+    return (
+      <div style={{ width: '100vw', height: '100vh', position: 'relative', background: dark ? bg : '#f5f4f1', overflow: 'hidden' }}>
+        {children}
+      </div>
+    );
+  }
   return (
     <div style={{
       width: 393, height: 852, borderRadius: 56, overflow: 'hidden',

@@ -23,14 +23,6 @@ export default function MoreScreen({ onNav }) {
       <div style={{ position: 'absolute', inset: 0, overflowY: 'auto', padding: '60px 20px 90px' }}>
         <div style={{ color: 'white', fontSize: 22, fontWeight: 800, letterSpacing: '-0.5px', marginBottom: 6, marginTop: 16 }}>Özellikler</div>
         <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, marginBottom: 20 }}>Tüm araçlar bir arada</div>
-        <div style={{ background: `linear-gradient(135deg,#2a1a00,${GOLD}22)`, border: `1px solid ${GOLD}33`, borderRadius: 20, padding: '18px 20px', marginBottom: 16, display: 'flex', alignItems: 'center', gap: 14 }}>
-          <div style={{ fontSize: 32 }}>✨</div>
-          <div style={{ flex: 1 }}>
-            <div style={{ fontSize: 14, fontWeight: 800, color: GOLD }}>Premium'a Yükselt</div>
-            <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.5)', marginTop: 2 }}>Reklamsız, tüm içerik açık</div>
-          </div>
-          <button style={{ background: GOLD, color: '#111', border: 'none', borderRadius: 12, padding: '8px 14px', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}>Dene</button>
-        </div>
         {items.map((item, i) => (
           <div key={i} onClick={() => item.action && onNav(item.action)}
             style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: 18, padding: '16px 18px', marginBottom: 8, display: 'flex', alignItems: 'center', gap: 14, cursor: 'pointer' }}>

@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import { GOLD } from './tokens';
+import { Capacitor } from '@capacitor/core';
+
+const isNative = Capacitor.isNativePlatform();
 
 import OnboardingScreen from './screens/OnboardingScreen';
 import LoginScreen from './screens/LoginScreen';
@@ -53,6 +56,10 @@ function renderScreen(active, nav) {
 export default function App() {
   const [active, setActive] = useState('onboarding');
   const nav = id => setActive(id);
+
+  if (isNative) {
+    return renderScreen(active, nav);
+  }
 
   return (
     <div style={{ width: '100%', height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: '#0d0d0d', position: 'relative', overflow: 'hidden' }}>

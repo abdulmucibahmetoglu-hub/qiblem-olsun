@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#112819"/>
+      <stop offset="100%" stop-color="#050c07"/>
+    </radialGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a06010"/>
+      <stop offset="35%" stop-color="#f5e060"/>
+      <stop offset="65%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#8a5010"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5e070"/>
+      <stop offset="100%" stop-color="#9a6820"/>
+    </linearGradient>
+    <linearGradient id="needle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe860"/>
+      <stop offset="100%" stop-color="#c07820"/>
+    </linearGradient>
+    <linearGradient id="kaabaBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c160a"/>
+      <stop offset="100%" stop-color="#120e06"/>
+    </linearGradient>
+    <radialGradient id="greenAura" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#2a7040" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="goldAura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="strongGlow">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sq"><rect width="1024" height="1024" rx="230" ry="230"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sq)">
+    <!-- Deep dark background -->
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <rect width="1024" height="1024" fill="url(#greenAura)"/>
+    <rect width="1024" height="1024" fill="url(#goldAura)"/>
+
+    <!-- Subtle Islamic pattern rings -->
+    <g opacity="0.06" fill="none" stroke="#d4a843" stroke-width="1.5">
+      <circle cx="512" cy="460" r="390"/>
+      <circle cx="512" cy="460" r="340"/>
+      <circle cx="512" cy="460" r="290"/>
+    </g>
+
+    <!-- Compass ring -->
+    <circle cx="512" cy="460" r="355" fill="none" stroke="url(#goldH)" stroke-width="2.5" opacity="0.5"/>
+
+    <!-- Compass tick marks -->
+    <g stroke="#d4a843" opacity="0.7">
+      <!-- N -->
+      <line x1="512" y1="108" x2="512" y2="138" stroke-width="5"/>
+      <!-- S -->
+      <line x1="512" y1="782" x2="512" y2="812" stroke-width="3"/>
+      <!-- E -->
+      <line x1="858" y1="460" x2="828" y2="460" stroke-width="3"/>
+      <!-- W -->
+      <line x1="166" y1="460" x2="196" y2="460" stroke-width="3"/>
+      <!-- NE NW SE SW -->
+      <line x1="763" y1="209" x2="742" y2="230" stroke-width="2" opacity="0.5"/>
+      <line x1="261" y1="209" x2="282" y2="230" stroke-width="2" opacity="0.5"/>
+      <line x1="763" y1="711" x2="742" y2="690" stroke-width="2" opacity="0.5"/>
+      <line x1="261" y1="711" x2="282" y2="690" stroke-width="2" opacity="0.5"/>
+    </g>
+
+    <!-- N label -->
+    <text x="512" y="100" text-anchor="middle" fill="#d4a843" font-size="58" font-weight="900" font-family="Georgia,serif" filter="url(#glow)" opacity="0.9">N</text>
+
+    <!-- ── Compass needle pointing SE (toward Mecca from Istanbul ~135°) ── -->
+    <g transform="translate(512,460) rotate(138)" filter="url(#strongGlow)">
+      <!-- Gold pointing tip -->
+      <polygon points="0,-280 -16,-50 16,-50" fill="url(#needle)" opacity="0.97"/>
+      <!-- Shadow tail -->
+      <polygon points="0,280 -14,50 14,50" fill="rgba(40,50,35,0.7)"/>
+    </g>
+
+    <!-- ── Kaaba ── -->
+    <g transform="translate(512,460)" filter="url(#glow)">
+      <!-- Ground shadow -->
+      <ellipse cx="0" cy="210" rx="200" ry="32" fill="rgba(0,0,0,0.5)"/>
+
+      <!-- Main body -->
+      <rect x="-168" y="60" width="336" height="190" rx="8" fill="url(#kaabaBody)"/>
+      <!-- Right face darker -->
+      <rect x="0" y="60" width="168" height="190" fill="rgba(0,0,0,0.35)" rx="0"/>
+
+      <!-- Roof -->
+      <polygon points="-196,60 0,-56 196,60" fill="#1a1208"/>
+      <!-- Roof right -->
+      <polygon points="0,-56 196,60 0,60" fill="rgba(0,0,0,0.3)"/>
+
+      <!-- Gold kiswa belt -->
+      <rect x="-168" y="60" width="336" height="28" fill="url(#goldH)" opacity="0.95"/>
+      <!-- Belt calligraphy hint -->
+      <rect x="-130" y="68" width="260" height="12" rx="6" fill="rgba(0,0,0,0.25)"/>
+
+      <!-- Door frame -->
+      <rect x="-62" y="122" width="124" height="128" rx="8" fill="rgba(0,0,0,0.6)"/>
+      <!-- Door arch -->
+      <path d="M-62,140 Q0,106 62,140" fill="rgba(0,0,0,0.6)"/>
+      <!-- Door gold top bar -->
+      <rect x="-62" y="122" width="124" height="14" fill="url(#goldH)" opacity="0.9"/>
+      <!-- Door side pillars -->
+      <rect x="-62" y="122" width="10" height="128" fill="url(#goldV)" opacity="0.55"/>
+      <rect x="52" y="122" width="10" height="128" fill="url(#goldV)" opacity="0.55"/>
+      <!-- Door handle -->
+      <circle cx="0" cy="188" r="7" fill="#d4a843" opacity="0.85"/>
+    </g>
+
+    <!-- Needle center hub -->
+    <circle cx="512" cy="460" r="28" fill="url(#goldH)" filter="url(#glow)"/>
+    <circle cx="512" cy="460" r="16" fill="#070e09"/>
+    <circle cx="512" cy="460" r="6" fill="#d4a843"/>
+
+    <!-- Crescent moon top right -->
+    <text x="798" y="190" text-anchor="middle" fill="#d4a843" font-size="70" opacity="0.65" filter="url(#glow)">☽</text>
+    <!-- Star -->
+    <circle cx="838" cy="130" r="8" fill="#d4a843" opacity="0.6"/>
+
+    <!-- Minaret left (slim elegant) -->
+    <g transform="translate(240,200)" opacity="0.75" filter="url(#glow)">
+      <rect x="-10" y="120" width="20" height="90" fill="none" stroke="url(#goldH)" stroke-width="2"/>
+      <rect x="-8" y="40" width="16" height="84" fill="none" stroke="url(#goldH)" stroke-width="1.5"/>
+      <rect x="-18" y="34" width="36" height="9" fill="url(#goldH)" opacity="0.6" rx="2"/>
+      <rect x="-6" y="6" width="12" height="36" fill="none" stroke="url(#goldH)" stroke-width="1.5"/>
+      <rect x="-13" y="0" width="26" height="8" fill="url(#goldH)" opacity="0.6" rx="2"/>
+      <polygon points="0,-20 -7,0 7,0" fill="url(#goldV)" opacity="0.85"/>
+      <text x="0" y="-22" text-anchor="middle" fill="#d4a843" font-size="20" opacity="0.75">☽</text>
+    </g>
+
+    <!-- Bottom gradient fade for depth -->
+    <rect x="0" y="800" width="1024" height="224" fill="url(#bg)" opacity="0.6"/>
+
+    <!-- Subtle gold line at bottom -->
+    <rect x="262" y="930" width="500" height="3" rx="2" fill="url(#goldH)" opacity="0.4"/>
+  </g>
+</svg>
